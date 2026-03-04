@@ -1,0 +1,7 @@
+{
+  "php.validate.executablePath": "C:/tools/php8.3/php.exe",
+  "[php]": {
+        "editor.tabSize": 4,
+        "editor.insertSpaces": true
+    }
+}

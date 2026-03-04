@@ -1,0 +1,165 @@
+.row-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex: auto;
+
+  .row-card-header-left {
+    display: flex;
+    align-items: center;
+
+    span.row-span {
+      .order-number {
+        color: #333;
+        font-size: 14px;
+      }
+
+      margin-right: 10px;
+    }
+  }
+
+  .row-card-header-right {
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+
+    span.row-span {
+      .order-number {
+        color: #333;
+        font-size: 14px;
+      }
+
+      margin-left: 10px;
+    }
+
+    .created {
+      color: var(--el-text-color-secondary);
+      font-size: 14px;
+    }
+
+    .source {
+      margin-top: 3px;
+      color: var(--el-color-primary);
+      font-size: 14px;
+      font-weight: bold;
+    }
+  }
+}
+
+.row-card-content {
+  margin-top: 20px;
+}
+
+.c-card-box {
+  margin-top: 20px;
+}
+.card-box-panel {
+  margin-bottom: 20px;
+}
+
+.card-box-panel-title {
+  color: #303133;
+  font-size: 14px;
+}
+
+.card-box-panel-content {
+  display: flex;
+  align-items: flex-end;
+  color: #303133;
+
+  .content-left {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+
+    .icon {
+      margin-right: 10px;
+    }
+
+    .panel-value {
+      font-size: 22px;
+      font-weight: bold;
+    }
+  }
+
+  .content-right {
+    font-size: 18px;
+    margin-left: auto;
+  }
+}
+
+.panel-tips {
+  font-size: 12px;
+  color: var(--el-text-color-secondary);
+  margin-top: 5px;
+}
+
+.c-square-loader{
+  width: 48px;
+  height: 48px;
+  margin: auto;
+  position: relative;
+}
+
+.c-square-loader:before {
+  content: '';
+  width: 48px;
+  height: 5px;
+  background: var(--el-color-primary-light-5);
+  position: absolute;
+  top: 60px;
+  left: 0;
+  border-radius: 50%;
+  animation: shadow324 0.5s linear infinite;
+}
+
+.c-square-loader:after {
+  content: '';
+  width: 100%;
+  height: 100%;
+  background: var(--el-color-primary);
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 4px;
+  animation: jump7456 0.5s linear infinite;
+}
+
+@keyframes jump7456 {
+  15% {
+    border-bottom-right-radius: 3px;
+  }
+
+  25% {
+    transform: translateY(9px) rotate(22.5deg);
+  }
+
+  50% {
+    transform: translateY(18px) scale(1, .9) rotate(45deg);
+    border-bottom-right-radius: 40px;
+  }
+
+  75% {
+    transform: translateY(9px) rotate(67.5deg);
+  }
+
+  100% {
+    transform: translateY(0) rotate(90deg);
+  }
+}
+
+@keyframes shadow324 {
+
+  0%,
+    100% {
+    transform: scale(1, 1);
+  }
+
+  50% {
+    transform: scale(1.2, 1);
+  }
+}
+
+#nprogress .bar{
+  background: var(--el-color-primary) !important;
+}
