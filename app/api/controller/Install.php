@@ -6,7 +6,6 @@ namespace app\api\controller;
 use Throwable;
 use ba\Random;
 use ba\Version;
-use think\App;
 use ba\Terminal;
 use ba\Filesystem;
 use think\facade\Db;
@@ -67,13 +66,10 @@ class Install extends Api
     static string $InstallationCompletionMark = 'install-end';
 
 
-    /**
-     * 构造方法
-     * @param App $app
-     */
-    public function __construct(App $app)
+    protected function initialize(): void
     {
-        parent::__construct($app);
+        // 本项目不开放在线安装，即使安装锁丢失也拒绝所有安装操作。
+        abort(response('', 404));
     }
 
     /**
